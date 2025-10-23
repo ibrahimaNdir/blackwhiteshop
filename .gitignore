@@ -1,0 +1,3 @@
+# Ignorer les vidéos lourdes
+assets/img/*.mp4
+assets/img/*.mov
